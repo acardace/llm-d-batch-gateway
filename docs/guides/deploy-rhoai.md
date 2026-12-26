@@ -713,7 +713,7 @@ oc wait tokenratelimitpolicy/inference-token-limit \
 > Kuadrant rate-limit counters resolve `auth.identity.*` against Authorino
 > *dynamic metadata*, which exists only if an AuthPolicy exports it with a
 > `response.success.filters.identity` filter (see the note under the batch
-> `RateLimitPolicy` above). With `aigateway.modelsAsAService: Managed`, the MaaS
+> `RateLimitPolicy` below). With `aigateway.modelsAsAService: Managed`, the MaaS
 > reconcilers add that filter and drive `TokenRateLimitPolicy` from subscription-scoped
 > identity fields. With MaaS `Removed`, as configured above, RHOAI generates
 > `AuthPolicy openshift-ingress/openshift-ai-inference-authn` from a template that
